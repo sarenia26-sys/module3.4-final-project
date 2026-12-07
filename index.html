@@ -30,6 +30,23 @@
             <a href="#" class="nav__link nav__link--login">Login</a>
             <a href="#" class="nav__link nav__link__btn">Sign Up</a>
           </div>
+          <button class="btn__menu" onclick="openmenu()">
+            <i class="fas fa-bars">
+            </i>
+          </button>
+          <div class="menu__backdrop">
+            <button class="btn__menu btn__menu--close">
+              <i class="fas fa-times"></i>
+            </button>
+            <div class="nav__links">
+            <a href="#" class="nav__link">About</a>
+            <a href="#" class="nav__link">Blog</a>
+            <a href="#" class="nav__link">Pricing</a>
+            <a href="#" class="nav__link">Contact Us</a>
+            <a href="#" class="nav__link nav__link--login">Login</a>
+            <a href="#" class="nav__link nav__link__btn">Sign Up</a>
+            </div>
+          </div>
         </div>
       </nav>
       <header>
@@ -51,7 +68,7 @@
                 />
                 <button class="header__email--btn">Get Started</button>
               </div>
-              <p class="header__customer--title">OUR TRUSTED COSTOMERS</p>
+              <div class="header__customer--title">OUR TRUSTED COSTOMERS</div>
               <img
                 class="header__customer--img"
                 src="assets/customers-logo-strip.680ac7c2e8ae28161d2c.png"
@@ -387,29 +404,247 @@
                     <p class="plan__detail">37 internal Pages</p>
                     <p class="plan__detail">Personal Assistance</p>
                   </div>
-                  </div>
+                </div>
                 <div class="btn__wrapper">
                   <button class="plan__btn third__plan">BUY NOW</button>
                 </div>
               </div>
               <svg
-              width="600"
-              height="600"
-              viewBox="0 0 600 600"
-              xmlns="http://www.w3.org/2000/svg"
-              class="plans__blob"
+                width="600"
+                height="600"
+                viewBox="0 0 600 600"
+                xmlns="http://www.w3.org/2000/svg"
+                class="plans__blob"
               >
+                <g transform="translate(300,300)">
+                  <path
+                    d="M82,-98.3C129.8,-57.7,208.2,-54.1,229.6,-26.6C251.1,1,215.6,52.5,172.9,74.9C130.2,97.2,80.3,90.4,37.8,107.5C-4.8,124.7,-40,165.7,-63.3,162.3C-86.5,158.8,-97.8,110.9,-109.3,72.2C-120.7,33.5,-132.2,4.1,-140.1,-37.4C-147.9,-79,-152.1,-132.6,-128.1,-177.3C-104.1,-222.1,-52.1,-258,-17.5,-237.2C17.1,-216.4,34.3,-138.9,82,-98.3Z"
+                    fill="#FFB4BC"
+                  ></path>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <div class="container">
+          <div class="row">
+              <img
+                class="testimonials__img"
+                src="assets/love-illustration.c759090fa833369ad6ffb6eb19cacb3e.svg"
+                alt="testimonials image"
+              />
+            <div class="testimonials__description">
+              <div class="section__tag purple">TESTIMONIALS</div>
+              <div class="section__title">
+                Our Clients <span class="purple">Love Us.</span>
+              </div>
+              <div class="section__para">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua enim
+                ad minim veniam.
+              </div>
+              <div class="testimonial">
+                <div class="testimonial__rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+              <div class="testimonial__title">Amazing User Experience</div>
+              <p class="testimonial__para">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                cupidatat non proident, sunt in culpa qui officia. Lorem ipsum
+                dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+                minim veniam, quis nostrud exercitation ullamco.
+              </p>
+              <div class="testimonial__bottom">
+                <div class="testimonial__profile">
+                  <img
+                    class="testimonial__img"
+                    src="assets/photo-1494790108377-be9c29b29330.avif"
+                    alt="profile img"
+                  />
+                  <div class="testimonial__description">
+                    <div class="testimonial__name">Charlotte Hale</div>
+                    <div class="testimonial__role">Director, Delos Inc.</div>
+                  </div>
+                </div>
+                <div class="testimonial__btns">
+                  <button class="testimonial__btn">
+                    <i class="fa-solid fa-arrow-left purple"></i>
+                  </button>
+                  <div class="divider"></div>
+                  <button class="testimonial__btn">
+                    <i class="fa-solid fa-arrow-right purple"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="start">
+        <div class="container">
+          <div class="row">
+            <svg viewBox="0 0 600 600" class="circle__blobs start__blob--1">
               <g transform="translate(300,300)">
-                <path
-                d="M82,-98.3C129.8,-57.7,208.2,-54.1,229.6,-26.6C251.1,1,215.6,52.5,172.9,74.9C130.2,97.2,80.3,90.4,37.8,107.5C-4.8,124.7,-40,165.7,-63.3,162.3C-86.5,158.8,-97.8,110.9,-109.3,72.2C-120.7,33.5,-132.2,4.1,-140.1,-37.4C-147.9,-79,-152.1,-132.6,-128.1,-177.3C-104.1,-222.1,-52.1,-258,-17.5,-237.2C17.1,-216.4,34.3,-138.9,82,-98.3Z"
-                fill="#FFB4BC"
-                ></path>
+                <path d="M153.6,-239C199.1,-209.8,236,-167.2,258.4,-118C280.9,-68.9,288.9,-13.1,281.2,40.4C273.5,93.9,250.1,145.2,214.7,186.1C179.3,226.9,131.9,257.4,80,272.6C28.2,287.8,-28.2,287.8,-80,272.6C-131.9,257.4,-179.3,226.9,-214.7,186.1C-250.1,145.2,-273.5,93.9,-281.2,40.4C-288.9,-13.1,-280.9,-68.9,-258.4,-118C-236,-167.2,-199.1,-209.8,-153.6,-239C-108.1,-268.3,-54.1,-284.1,0,-284.1C54.1,-284.1,108.1,-268.3,153.6,-239Z" fill="rgb(80,17,204)"></path>
               </g>
             </svg>
-          </div>
+            <svg viewBox="0 0 600 600" class="circle__blobs start__blob--2">
+              <g transform="translate(300,300)">
+                <path d="M153.6,-239C199.1,-209.8,236,-167.2,258.4,-118C280.9,-68.9,288.9,-13.1,281.2,40.4C273.5,93.9,250.1,145.2,214.7,186.1C179.3,226.9,131.9,257.4,80,272.6C28.2,287.8,-28.2,287.8,-80,272.6C-131.9,257.4,-179.3,226.9,-214.7,186.1C-250.1,145.2,-273.5,93.9,-281.2,40.4C-288.9,-13.1,-280.9,-68.9,-258.4,-118C-236,-167.2,-199.1,-209.8,-153.6,-239C-108.1,-268.3,-54.1,-284.1,0,-284.1C54.1,-284.1,108.1,-268.3,153.6,-239Z" fill="rgb(80,17,204)"></path>
+              </g>
+            </svg>
+            <div class="start__container">
+              <div class="start__description">
+                <div class="start__title">
+                  Developers all over the world are happily using Treact.
+                </div>
+                <div class="start__btns">
+                  <button class="start__btn--1">
+                    Get Started
+                  </button>    
+                  <button class="start__btn--2">
+                    Contact Us
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
     </main>
+    <footer>
+      <svg viewBox="0 0 600 600" class="circle__blobs footer__blob--1">
+        <g transform="translate(300,300)">
+          <path d="M153.6,-239C199.1,-209.8,236,-167.2,258.4,-118C280.9,-68.9,288.9,-13.1,281.2,40.4C273.5,93.9,250.1,145.2,214.7,186.1C179.3,226.9,131.9,257.4,80,272.6C28.2,287.8,-28.2,287.8,-80,272.6C-131.9,257.4,-179.3,226.9,-214.7,186.1C-250.1,145.2,-273.5,93.9,-281.2,40.4C-288.9,-13.1,-280.9,-68.9,-258.4,-118C-236,-167.2,-199.1,-209.8,-153.6,-239C-108.1,-268.3,-54.1,-284.1,0,-284.1C54.1,-284.1,108.1,-268.3,153.6,-239Z" fill="rgba(80,17,204)"></path>
+        </g>
+      </svg>
+      <svg viewBox="0 0 600 600" class="circle__blobs footer__blob--2">
+        <g transform="translate(300,300)">
+          <path d="M153.6,-239C199.1,-209.8,236,-167.2,258.4,-118C280.9,-68.9,288.9,-13.1,281.2,40.4C273.5,93.9,250.1,145.2,214.7,186.1C179.3,226.9,131.9,257.4,80,272.6C28.2,287.8,-28.2,287.8,-80,272.6C-131.9,257.4,-179.3,226.9,-214.7,186.1C-250.1,145.2,-273.5,93.9,-281.2,40.4C-288.9,-13.1,-280.9,-68.9,-258.4,-118C-236,-167.2,-199.1,-209.8,-153.6,-239C-108.1,-268.3,-54.1,-284.1,0,-284.1C54.1,-284.1,108.1,-268.3,153.6,-239Z" fill="rgba(80,17,204)"></path>
+        </g>
+      </svg>
+      <div class="row">
+        <div class="footer__columns">
+          <div class="footer__column">
+            <div class="column__title">
+              MAIN
+            </div>
+            <a class="column__link">
+              Blog
+            </a>
+            <a class="column__link">
+              FAQs
+            </a>
+            <a class="column__link">
+              Support
+            </a>
+            <a class="column__link">
+              About Us
+            </a>
+          </div>
+           <div class="footer__column">
+            <div class="column__title">
+              PRODUCT
+            </div>
+            <a class="column__link">
+              Log In
+            </a>
+            <a class="column__link">
+              Personal
+            </a>
+            <a class="column__link">
+              Business
+            </a>
+            <a class="column__link">
+              Team
+            </a>
+          </div>
+           <div class="footer__column">
+            <div class="column__title">
+              PRESS
+            </div>
+            <a class="column__link">
+              Logos
+            </a>
+            <a class="column__link">
+              Events
+            </a>
+            <a class="column__link">
+              Stories
+            </a>
+            <a class="column__link">
+              Office
+            </a>
+          </div>
+           <div class="footer__column">
+            <div class="column__title">
+              TEAM
+            </div>
+            <a class="column__link">
+              Career
+            </a>
+            <a class="column__link">
+              Founders
+            </a>
+            <a class="column__link">
+              Cultures
+            </a>
+            <a class="column__link">
+              Onboarding
+            </a>
+          </div>
+           <div class="footer__column">
+            <div class="column__title">
+              LEGAL
+            </div>
+            <a class="column__link">
+              GDPR
+            </a>
+            <a class="column__link">
+              Private Policy
+            </a>
+            <a class="column__link">
+              Terms of Service
+            </a>
+            <a class="column__link">
+              Disclaimer
+            </a>
+           </div>
+        </div>
+        <div class="footer__divider"></div>
+        <div class="footer__info">
+            <div class="footer__logo">
+            <img
+              class="footer__logo--img"
+              src="assets/logo-light.d9a5d1b5be5ea077b26864fdfc2e96a4.svg"
+              alt="logo"
+            />
+            <div class="footer__logo--title">Treact Inc.</div>
+          </div>
+          <div class="footer__copyright"> © 2018 Treact Inc. All Rights Reserved. </div>
+          <div class="footer__social--links">
+            <a class="footer__social--link">
+           <i class="fa-brands fa-facebook-f"></i>
+            </a>
+             <a class="footer__social--link">
+              <i class="fa-brands fa-twitter"></i>
+            </a>
+             <a class="footer__social--link">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
