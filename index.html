@@ -28,27 +28,27 @@
             <a href="#" class="nav__link">Pricing</a>
             <a href="#" class="nav__link">Contact Us</a>
             <a href="#" class="nav__link nav__link--login">Login</a>
-            <a href="#" class="nav__link nav__link__btn">Sign Up</a>
+            <a href="#" class="nav__link nav__link--btn">Sign Up</a>
           </div>
           <button class="btn__menu" onclick="openmenu()">
             <i class="fas fa-bars">
             </i>
           </button>
-          <div class="menu__backdrop">
-            <button class="btn__menu btn__menu--close">
-              <i class="fas fa-times"></i>
-            </button>
-            <div class="nav__links">
-            <a href="#" class="nav__link">About</a>
-            <a href="#" class="nav__link">Blog</a>
-            <a href="#" class="nav__link">Pricing</a>
-            <a href="#" class="nav__link">Contact Us</a>
-            <a href="#" class="nav__link nav__link--login">Login</a>
-            <a href="#" class="nav__link nav__link__btn">Sign Up</a>
-            </div>
-          </div>
         </div>
-      </nav>
+    </nav>
+    <div class="menu__backdrop">
+      <button class="btn__menu btn__menu--close" onclick=closemenu()>
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="menu__links">
+      <a href="#about" class="menu__link" onclick="closemenu()">About</a>
+      <a href="#blog" class="menu__link"  onclick="closemenu()">Blog</a>
+      <a href="#pricing" class="menu__link" onclick="closemenu()">Pricing</a>
+      <a href="#contact__us" class="menu__link" onclick="closemenu()">Contact Us</a>
+      <a href="#login" class="menu__link menu__link--login"  onclick="closemenu()">Login</a>
+      <a href="#signup" class="nav__link nav__link--btn"  onclick="closemenu()">Sign Up</a>
+      </div>
+      </div>
       <header>
         <div class="container">
           <div class="row">
